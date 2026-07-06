@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | SchoolShop</title>
+    <link rel="stylesheet" href="Aufgabe3.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>📚 SchoolShop</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="produkte.html">Produkte</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Team -->
+        <section class="team">
+
+            <h2>Meine Angaben</h2>
+
+            <div class="team-container">
+
+                <div class="team-card">
+                    <img src="images/team.jpg" alt="Team">
+                    <h3>Liliane:</h3>
+                    <p>
+                        Ich bin Schülerin in der Klasse AP25a. Momentan besuche ich das Modul 293. 
+                        In diesem Projekt musste ich einen Webshop erstellen. 
+                        Dies ist dieser Webshop.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Kontaktformular -->
+        <section class="kontakt">
+
+            <h2>Kontaktformular</h2>
+
+            <form>
+
+                <label for="name">Name</label>
+                <input type="text" id="name" required>
+
+                <label for="email">E-Mail</label>
+                <input type="email" id="email" required>
+
+                <label for="betreff">Betreff</label>
+                <select id="betreff" required>
+                    <option value="">Bitte auswählen</option>
+                    <option>Bestellung</option>
+                    <option>Produktfrage</option>
+                    <option>Reklamation</option>
+                    <option>Lieferung</option>
+                </select>
+
+                <label for="nachricht">Nachricht</label>
+                <textarea id="nachricht" rows="6" required></textarea>
+
+                <button type="submit">Nachricht senden</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SchoolShop | M293 Projekt</p>
+    </footer>
+
+</body>
+</html>
